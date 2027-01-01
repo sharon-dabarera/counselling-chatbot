@@ -1,0 +1,4 @@
+# Windows-runnable dependencies (Python 3.11 or 3.12 recommended)
+streamlit>=1.40,<2.0
+rdflib>=7.1,<8.0
+numpy>=1.26,<3.0

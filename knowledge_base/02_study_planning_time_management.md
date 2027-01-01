@@ -1,0 +1,6 @@
+Title: Managing your time and planning study
+Publisher: Lincoln University Library, Te Kete Wanaka (summarised)
+Source-URL: https://ltl.lincoln.ac.nz/learning-and-research/study-skills/managing-your-time/
+Category: study-planning
+---
+University students have to self-manage their time because lecturers do not set times for revising course material or starting assessments. A practical method is to write all assessment due dates and their weightings on one calendar or semester planner, colour coding each course, so the amount of time each assessment deserves is visible. Major assessments should be broken into smaller tasks, working backwards from the due date to find a realistic start date. Planning the week ahead in a diary, including regular revision times for each course as well as social, sporting and family activities, helps students keep up with course material instead of falling behind and feeling stressed. Daily to-do lists made of short study sessions with regular breaks are easier to complete than one long session. A regular study place with few distractions, such as a library, also helps concentration. Balanced weeks that include rest and social time are part of good time management, not a reward that has to be earned after all work is finished.

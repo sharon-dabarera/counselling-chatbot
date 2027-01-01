@@ -1,0 +1,6 @@
+Title: Homesickness and adjusting to university
+Publisher: University of Liverpool Student Services (summarised)
+Source-URL: https://www.liverpool.ac.uk/studentsupport/mental-wellbeing/self-help/name,1270897,en.html
+Category: adjustment-wellbeing
+---
+Many students feel homesick to some extent during their first weeks at university, while also managing laundry, getting to class on time, coursework, making new friends and building a new life in a new place. Feeling homesick is normal, and a student who feels down is unlikely to be the only one. Helpful steps include admitting the feeling instead of fighting it, keeping in touch with friends and family while also giving time to getting involved at university, and trying new activities even when they feel uncomfortable at first. Talking to peers, an academic adviser or student services can help. Making a room feel personal with familiar items such as photos, finding a daily routine, exploring the surroundings, and getting enough food and sleep all support adjustment. Students should avoid making major decisions, such as leaving the course, while homesickness is at its strongest, and should talk to someone first. Being realistic about student life matters too: nobody can work every hour of the week, and time for friends and leisure is necessary.

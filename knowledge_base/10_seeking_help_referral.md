@@ -1,0 +1,6 @@
+Title: When and how to seek human help
+Publisher: National Institute of Mental Health, Sri Lanka; KDU (summarised)
+Source-URL: https://nimh.health.gov.lk/en/1926-national-mental-health-helpline/
+Category: support-services
+---
+A support chatbot can give preliminary information, but some situations need a qualified human professional. Students should seek human help promptly if distress is severe or getting worse, if they cannot cope with daily activities, if they have thoughts of harming themselves or others, if they are experiencing abuse or violence, or if a problem keeps returning despite self-help. In Sri Lanka, the National Mental Health Helpline is 1926, run by the National Institute of Mental Health. At university, students can approach trained counsellors through student support services, talk to a mentor, lecturer or academic adviser about academic difficulties, and use campus medical facilities for first aid, information and referrals. KDU lists counselling for study, relationship and adjustment challenges and says helpline numbers are updated regularly on its official facilities page. If someone is in immediate danger, local emergency services or the nearest hospital emergency unit should be contacted. Seeking help early is sensible and common; students do not need to wait until a problem becomes a crisis.

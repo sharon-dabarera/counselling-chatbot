@@ -1,0 +1,6 @@
+Title: Exam stress
+Publisher: Berkshire Healthcare NHS Foundation Trust (summarised)
+Source-URL: https://www.berkshirehealthcare.nhs.uk/advice/managing-feelings/exam-stress
+Category: exam-stress
+---
+Exam stress is excessive worry about upcoming exams, fear of being evaluated, and apprehension about the consequences. It is experienced by many students and is manageable with a plan. Helpful steps include leaving plenty of time to revise instead of last-minute cramming, developing a revision timetable that includes time for fun and relaxation, and taking a short break as soon as concentration fades. Students should not try to be perfect, and should not be put off by peers who claim to do huge amounts of revision. If course material is not understood, taking action by asking a tutor or classmates usually helps more than worrying alone. Talking to a friend, family member or tutor when feeling very worried or anxious is recommended instead of keeping feelings bottled up. Maintaining a healthy lifestyle with sleep, food and exercise supports revision. Before an exam, resting well the night before, knowing where the exam is held and when it starts, and arriving early reduce avoidable stress. After an exam, it helps to let it go rather than replaying answers, because worrying will not change the mark.

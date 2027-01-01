@@ -1,0 +1,6 @@
+Title: Effective revision for exams
+Publisher: University of Brighton (summarised)
+Source-URL: https://www.brighton.ac.uk/studying-here/applying-to-brighton/advice-for-students/revision-advice.aspx
+Category: exam-stress
+---
+A structured revision plan allocates time to each subject and makes sure everything needed is covered. Setting realistic revision goals keeps motivation up, and time management techniques such as the Pomodoro technique, working for twenty-five minutes then taking a five-minute break, help balance focused work with rest. Consistent shorter study spread over a few weeks is better than cramming everything into the night before an exam. A personalised revision timetable breaks revision into manageable chunks, prioritises difficult topics, and schedules breaks. Active techniques such as mind maps, flashcards and summarising notes in the student's own words usually help memory more than passive re-reading. Practising with past papers helps students get used to the format and timing of questions. If starting feels hard, a two-minute rule can help: commit to working for just two minutes, then take a break if needed. Getting enough sleep and taking time to relax between revision sessions are part of effective revision, not time wasted.

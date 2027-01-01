@@ -1,0 +1,367 @@
+@prefix sup: <http://example.org/student-support#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# ============================================================
+# Student Support Ontology for an ontology-enhanced RAG chatbot
+# 41_CS32082 Natural Language Processing - Individual CW-01
+#
+# The chatbot reads classification keywords, expansion terms,
+# KB categories, recommended resources and referral services
+# from this file at runtime (chatbot/ontology.py), so editing
+# this ontology changes system behaviour.
+# ============================================================
+
+sup:StudentSupportOntology a owl:Ontology ;
+    rdfs:label "Student Support Ontology" ;
+    rdfs:comment "Concerns, resources, guidance documents and referral services for undergraduate student support." .
+
+# ---------------- Classes ----------------
+
+sup:Student a owl:Class ;
+    rdfs:label "Student" ;
+    rdfs:comment "An undergraduate student using the support chatbot." .
+
+sup:StudentConcern a owl:Class ;
+    rdfs:label "StudentConcern" ;
+    rdfs:comment "A concern or difficulty a student may raise." .
+
+sup:AcademicConcern a owl:Class ;
+    rdfs:subClassOf sup:StudentConcern ;
+    rdfs:label "AcademicConcern" ;
+    rdfs:comment "Concerns about study, assessment and academic progress." .
+
+sup:WellbeingConcern a owl:Class ;
+    rdfs:subClassOf sup:StudentConcern ;
+    rdfs:label "WellbeingConcern" ;
+    rdfs:comment "Concerns about adjustment, stress, sleep and general wellbeing." .
+
+sup:SupportConcern a owl:Class ;
+    rdfs:subClassOf sup:StudentConcern ;
+    rdfs:label "SupportConcern" ;
+    rdfs:comment "Concerns about finding or using support services." .
+
+sup:SupportResource a owl:Class ;
+    rdfs:label "SupportResource" ;
+    rdfs:comment "A self-help resource, strategy set or support offering." .
+
+sup:GuidanceDocument a owl:Class ;
+    rdfs:label "GuidanceDocument" ;
+    rdfs:comment "A knowledge-base document summarising an approved source." .
+
+sup:ReferralService a owl:Class ;
+    rdfs:label "ReferralService" ;
+    rdfs:comment "A human service a student can be referred to." .
+
+sup:UrgencyLevel a owl:Class ;
+    rdfs:label "UrgencyLevel" ;
+    rdfs:comment "How urgently human support should be sought." .
+
+# ---------------- Object properties ----------------
+
+sup:hasConcern a owl:ObjectProperty ;
+    rdfs:domain sup:Student ;
+    rdfs:range sup:StudentConcern ;
+    rdfs:label "hasConcern" .
+
+sup:supportedBy a owl:ObjectProperty ;
+    rdfs:domain sup:StudentConcern ;
+    rdfs:range sup:GuidanceDocument ;
+    rdfs:label "supportedBy" ;
+    rdfs:comment "Guidance documents that provide evidence for this concern." .
+
+sup:recommendsResource a owl:ObjectProperty ;
+    rdfs:domain sup:StudentConcern ;
+    rdfs:range sup:SupportResource ;
+    rdfs:label "recommendsResource" .
+
+sup:requiresReferral a owl:ObjectProperty ;
+    rdfs:domain sup:StudentConcern ;
+    rdfs:range sup:ReferralService ;
+    rdfs:label "requiresReferral" ;
+    rdfs:comment "Human service to signpost when this concern needs a person." .
+
+sup:hasUrgency a owl:ObjectProperty ;
+    rdfs:domain sup:StudentConcern ;
+    rdfs:range sup:UrgencyLevel ;
+    rdfs:label "hasUrgency" .
+
+# ---------------- Data properties ----------------
+
+sup:title a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:label "title" .
+
+sup:description a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:label "description" .
+
+sup:sourceURL a owl:DatatypeProperty ;
+    rdfs:range xsd:anyURI ;
+    rdfs:label "sourceURL" .
+
+sup:applicableConcern a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:label "applicableConcern" .
+
+sup:eligibility a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:label "eligibility" .
+
+sup:hasKeyword a owl:DatatypeProperty ;
+    rdfs:domain sup:StudentConcern ;
+    rdfs:range xsd:string ;
+    rdfs:label "hasKeyword" ;
+    rdfs:comment "Query phrases that indicate this concern (used for classification)." .
+
+sup:hasExpansionTerm a owl:DatatypeProperty ;
+    rdfs:domain sup:StudentConcern ;
+    rdfs:range xsd:string ;
+    rdfs:label "hasExpansionTerm" ;
+    rdfs:comment "Terms added to the retrieval query for this concern." .
+
+sup:mapsToCategory a owl:DatatypeProperty ;
+    rdfs:domain sup:StudentConcern ;
+    rdfs:range xsd:string ;
+    rdfs:label "mapsToCategory" ;
+    rdfs:comment "Knowledge-base category used to filter retrieval." .
+
+# ---------------- Urgency individuals ----------------
+
+sup:RoutineUrgency a sup:UrgencyLevel ;
+    rdfs:label "Routine" ;
+    sup:description "Self-help guidance first; human support if it persists." .
+
+sup:PromptUrgency a sup:UrgencyLevel ;
+    rdfs:label "Prompt" ;
+    sup:description "Encourage contacting a human service soon." .
+
+sup:ImmediateUrgency a sup:UrgencyLevel ;
+    rdfs:label "Immediate" ;
+    sup:description "Immediate human/emergency support; handled by the safety layer." .
+
+# ---------------- Guidance documents (mirror the KB) ----------------
+
+sup:DocAcademicDifficulties a sup:GuidanceDocument ;
+    rdfs:label "Getting back on track when studies feel difficult" ;
+    sup:title "Getting back on track when studies feel difficult" ;
+    sup:sourceURL "https://libguides.newcastle.edu.au/c.php?g=965615&p=7015069" ;
+    sup:applicableConcern "Academic difficulty" .
+
+sup:DocStudyPlanning a sup:GuidanceDocument ;
+    rdfs:label "Managing your time and planning study" ;
+    sup:title "Managing your time and planning study" ;
+    sup:sourceURL "https://ltl.lincoln.ac.nz/learning-and-research/study-skills/managing-your-time/" ;
+    sup:applicableConcern "Study planning and time management" .
+
+sup:DocExamStress a sup:GuidanceDocument ;
+    rdfs:label "Exam stress" ;
+    sup:title "Exam stress" ;
+    sup:sourceURL "https://www.berkshirehealthcare.nhs.uk/advice/managing-feelings/exam-stress" ;
+    sup:applicableConcern "Exam stress" .
+
+sup:DocRevision a sup:GuidanceDocument ;
+    rdfs:label "Effective revision for exams" ;
+    sup:title "Effective revision for exams" ;
+    sup:sourceURL "https://www.brighton.ac.uk/studying-here/applying-to-brighton/advice-for-students/revision-advice.aspx" ;
+    sup:applicableConcern "Revision planning" .
+
+sup:DocHomesickness a sup:GuidanceDocument ;
+    rdfs:label "Homesickness and adjusting to university" ;
+    sup:title "Homesickness and adjusting to university" ;
+    sup:sourceURL "https://www.liverpool.ac.uk/studentsupport/mental-wellbeing/self-help/name,1270897,en.html" ;
+    sup:applicableConcern "Adjustment and homesickness" .
+
+sup:DocLoneliness a sup:GuidanceDocument ;
+    rdfs:label "Adjustment, homesickness and loneliness" ;
+    sup:title "Adjustment, homesickness and loneliness" ;
+    sup:sourceURL "https://www.jcu.edu.au/health-wellbeing-belonging/resources/information-sheets/Information-Sheet-Adjustment-Homesickness-and-Loneliness.pdf" ;
+    sup:applicableConcern "Loneliness and connection" .
+
+sup:DocSleep a sup:GuidanceDocument ;
+    rdfs:label "Tiredness, fatigue and sleep habits" ;
+    sup:title "Tiredness, fatigue and sleep habits" ;
+    sup:sourceURL "https://www.nhs.uk/symptoms/tiredness-and-fatigue/" ;
+    sup:applicableConcern "Sleep and tiredness" .
+
+sup:DocStress a sup:GuidanceDocument ;
+    rdfs:label "Stress and stress management" ;
+    sup:title "Stress and stress management" ;
+    sup:sourceURL "https://www.who.int/news-room/questions-and-answers/item/stress" ;
+    sup:applicableConcern "General stress" .
+
+sup:DocKduServices a sup:GuidanceDocument ;
+    rdfs:label "Facilities and support services for KDU students" ;
+    sup:title "Facilities and support services for KDU students" ;
+    sup:sourceURL "https://kdu.ac.lk/facilities-for-students/" ;
+    sup:applicableConcern "Finding KDU support services" .
+
+sup:DocSeekingHelp a sup:GuidanceDocument ;
+    rdfs:label "When and how to seek human help" ;
+    sup:title "When and how to seek human help" ;
+    sup:sourceURL "https://nimh.health.gov.lk/en/1926-national-mental-health-helpline/" ;
+    sup:applicableConcern "Referral and urgent help" .
+
+sup:DocAdvising a sup:GuidanceDocument ;
+    rdfs:label "Academic counselling, mentoring and advising" ;
+    sup:title "Academic counselling, mentoring and advising" ;
+    sup:sourceURL "https://kdu.ac.lk/faqs/" ;
+    sup:applicableConcern "Academic advising" .
+
+# ---------------- Support resources ----------------
+
+sup:StudyRecoveryPlan a sup:SupportResource ;
+    rdfs:label "Study recovery plan" ;
+    sup:description "Name the exact academic problem, split the backlog into short/medium/long tasks, and review priorities daily." ;
+    sup:eligibility "Any undergraduate student" .
+
+sup:WeeklyStudyPlanner a sup:SupportResource ;
+    rdfs:label "Weekly study planner" ;
+    sup:description "One calendar of assessment dates and weightings, weekly revision blocks, and daily to-do lists with breaks." ;
+    sup:eligibility "Any undergraduate student" .
+
+sup:RevisionTimetable a sup:SupportResource ;
+    rdfs:label "Revision timetable with breaks" ;
+    sup:description "Structured revision blocks (for example 25 minutes work, 5 minutes break), difficult topics first, past-paper practice, protected sleep." ;
+    sup:eligibility "Any undergraduate student" .
+
+sup:AdjustmentRoutine a sup:SupportResource ;
+    rdfs:label "Adjustment and connection routine" ;
+    sup:description "Daily routine, familiar room items, regular contact with home balanced with campus activities, clubs and study groups." ;
+    sup:eligibility "Any undergraduate student" .
+
+sup:SleepHygieneRoutine a sup:SupportResource ;
+    rdfs:label "Sleep hygiene routine" ;
+    sup:description "Regular sleep/wake times, wind-down before bed, dark quiet room, no caffeine or screens late in the evening." ;
+    sup:eligibility "Any undergraduate student" .
+
+sup:StressManagementSkills a sup:SupportResource ;
+    rdfs:label "Everyday stress management skills" ;
+    sup:description "Daily routine, sleep, exercise, balanced meals, social connection and brief daily stress-management practice." ;
+    sup:eligibility "Any undergraduate student" .
+
+sup:SupportServiceDirectory a sup:SupportResource ;
+    rdfs:label "KDU Facilities for Students page" ;
+    sup:description "Official KDU page listing counselling, careers guidance, medical facilities, libraries and current helpline details." ;
+    sup:sourceURL "https://kdu.ac.lk/facilities-for-students/" ;
+    sup:eligibility "KDU students" .
+
+# ---------------- Referral services ----------------
+
+sup:KduCounselling a sup:ReferralService ;
+    rdfs:label "KDU counselling / student support" ;
+    sup:description "Trained counsellors for study, relationship and adjustment challenges; check the official KDU facilities page for current helpline details." ;
+    sup:sourceURL "https://kdu.ac.lk/facilities-for-students/" ;
+    sup:eligibility "KDU students" .
+
+sup:AcademicAdvising a sup:ReferralService ;
+    rdfs:label "Academic advising / mentor / lecturer" ;
+    sup:description "First route for module choices, degree requirements, study load and repeated academic difficulty; can refer onward." ;
+    sup:sourceURL "https://kdu.ac.lk/faqs/" ;
+    sup:eligibility "KDU students" .
+
+sup:CampusMedical a sup:ReferralService ;
+    rdfs:label "Campus medical facilities" ;
+    sup:description "On-campus medical room for first-aid treatment, information and referrals, as listed by KDU." ;
+    sup:sourceURL "https://kdu.ac.lk/facilities-for-students/" ;
+    sup:eligibility "KDU students" .
+
+sup:NationalMentalHealthHelpline a sup:ReferralService ;
+    rdfs:label "National Mental Health Helpline 1926" ;
+    sup:description "Sri Lanka National Mental Health Helpline (1926), run by the National Institute of Mental Health." ;
+    sup:sourceURL "https://nimh.health.gov.lk/en/1926-national-mental-health-helpline/" ;
+    sup:eligibility "Anyone in Sri Lanka" .
+
+# ---------------- Concern individuals ----------------
+
+sup:AcademicDifficulty a sup:AcademicConcern ;
+    rdfs:label "Academic difficulty" ;
+    sup:description "Falling behind, not understanding material, or struggling with coursework." ;
+    sup:hasKeyword "falling behind", "behind in", "failing", "fail", "don't understand",
+        "do not understand", "can't understand", "struggling with my studies",
+        "struggling in class", "lectures", "coursework", "assignments piling",
+        "backlog", "grades", "marks are low", "difficult subject" ;
+    sup:hasExpansionTerm "academic difficulty backlog priorities lecturer tutor help" ;
+    sup:mapsToCategory "academic-difficulties", "study-planning" ;
+    sup:supportedBy sup:DocAcademicDifficulties, sup:DocStudyPlanning ;
+    sup:recommendsResource sup:StudyRecoveryPlan ;
+    sup:requiresReferral sup:AcademicAdvising ;
+    sup:hasUrgency sup:RoutineUrgency .
+
+sup:StudyPlanning a sup:AcademicConcern ;
+    rdfs:label "Study planning and time management" ;
+    sup:description "Organising study time, deadlines and revision across modules." ;
+    sup:hasKeyword "time management", "study plan", "plan my study", "timetable",
+        "schedule", "procrastinating", "procrastination", "deadlines", "organise my time",
+        "organize my time", "too much work", "workload" ;
+    sup:hasExpansionTerm "time management planner deadlines weekly schedule breaks" ;
+    sup:mapsToCategory "study-planning", "academic-difficulties" ;
+    sup:supportedBy sup:DocStudyPlanning, sup:DocAcademicDifficulties ;
+    sup:recommendsResource sup:WeeklyStudyPlanner ;
+    sup:requiresReferral sup:AcademicAdvising ;
+    sup:hasUrgency sup:RoutineUrgency .
+
+sup:ExamStress a sup:AcademicConcern ;
+    rdfs:label "Exam stress" ;
+    sup:description "Worry and anxiety about upcoming examinations and revision." ;
+    sup:hasKeyword "exam", "exams", "revision", "revise", "test anxiety",
+        "exam stress", "nervous about the paper", "finals" ;
+    sup:hasExpansionTerm "exam stress revision timetable breaks sleep past papers" ;
+    sup:mapsToCategory "exam-stress" ;
+    sup:supportedBy sup:DocExamStress, sup:DocRevision ;
+    sup:recommendsResource sup:RevisionTimetable ;
+    sup:requiresReferral sup:KduCounselling ;
+    sup:hasUrgency sup:RoutineUrgency .
+
+sup:AdjustmentHomesickness a sup:WellbeingConcern ;
+    rdfs:label "Adjustment and homesickness" ;
+    sup:description "Difficulty adjusting to university life, missing home, loneliness." ;
+    sup:hasKeyword "homesick", "miss home", "missing home", "lonely", "loneliness",
+        "adjusting", "new to university", "no friends", "make friends",
+        "away from home", "settling in" ;
+    sup:hasExpansionTerm "homesickness adjustment routine connection friends support" ;
+    sup:mapsToCategory "adjustment-wellbeing" ;
+    sup:supportedBy sup:DocHomesickness, sup:DocLoneliness ;
+    sup:recommendsResource sup:AdjustmentRoutine ;
+    sup:requiresReferral sup:KduCounselling ;
+    sup:hasUrgency sup:RoutineUrgency .
+
+sup:SleepProblem a sup:WellbeingConcern ;
+    rdfs:label "Sleep and tiredness" ;
+    sup:description "Poor sleep, tiredness and fatigue affecting study." ;
+    sup:hasKeyword "sleep", "can't sleep", "cannot sleep", "insomnia", "tired",
+        "fatigue", "exhausted", "wake up at night", "sleepy" ;
+    sup:hasExpansionTerm "sleep habits tiredness routine caffeine screens" ;
+    sup:mapsToCategory "adjustment-wellbeing" ;
+    sup:supportedBy sup:DocSleep, sup:DocStress ;
+    sup:recommendsResource sup:SleepHygieneRoutine ;
+    sup:requiresReferral sup:CampusMedical ;
+    sup:hasUrgency sup:RoutineUrgency .
+
+sup:GeneralStress a sup:WellbeingConcern ;
+    rdfs:label "General stress and overwhelm" ;
+    sup:description "Feeling stressed, overwhelmed or unable to cope with pressure." ;
+    sup:hasKeyword "stressed", "stress", "overwhelmed", "pressure", "anxious",
+        "anxiety", "worried all the time", "burnout", "burnt out" ;
+    sup:hasExpansionTerm "stress management routine sleep exercise connection help" ;
+    sup:mapsToCategory "adjustment-wellbeing", "exam-stress" ;
+    sup:supportedBy sup:DocStress, sup:DocSleep ;
+    sup:recommendsResource sup:StressManagementSkills ;
+    sup:requiresReferral sup:KduCounselling ;
+    sup:hasUrgency sup:PromptUrgency .
+
+sup:FindingSupportServices a sup:SupportConcern ;
+    rdfs:label "Finding counselling and support services" ;
+    sup:description "How to reach counselling, advising, medical or other support." ;
+    sup:hasKeyword "counselling", "counseling", "counsellor", "counselor",
+        "support services", "student support", "helpline", "who can i talk to",
+        "talk to someone", "academic advising", "mentor", "medical centre",
+        "medical center" ;
+    sup:hasExpansionTerm "counselling student support services helpline referral" ;
+    sup:mapsToCategory "support-services" ;
+    sup:supportedBy sup:DocKduServices, sup:DocSeekingHelp, sup:DocAdvising ;
+    sup:recommendsResource sup:SupportServiceDirectory ;
+    sup:requiresReferral sup:KduCounselling ;
+    sup:hasUrgency sup:PromptUrgency .

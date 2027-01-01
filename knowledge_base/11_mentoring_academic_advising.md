@@ -1,0 +1,6 @@
+Title: Academic counselling, mentoring and advising
+Publisher: General Sir John Kotelawala Defence University (summarised)
+Source-URL: https://kdu.ac.lk/faqs/
+Category: support-services
+---
+KDU lists academic counselling among its student support services, together with library access, medical services, sports and recreation, and language labs. Academic advising and mentoring are the right first route for questions about choosing or changing modules, understanding degree requirements, planning study load, repeated academic difficulty, or uncertainty about whether a personal problem is affecting assessments. A mentor or adviser can help a student understand options, prioritise actions, and find the correct office or service, and can refer the student to counselling or medical support when the problem is personal rather than purely academic. Students get more from an advising meeting if they bring a short summary of the problem, relevant deadlines, and what they have already tried. Because procedures, deadlines and eligibility rules can change and may differ by faculty or programme, students should confirm current rules with their faculty or academic adviser instead of relying on a chatbot or on other students' experiences. This chatbot does not know a student's personal academic record and cannot make decisions about extensions, deferrals or results.

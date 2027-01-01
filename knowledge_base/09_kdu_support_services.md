@@ -1,0 +1,6 @@
+Title: Facilities and support services for KDU students
+Publisher: General Sir John Kotelawala Defence University (summarised)
+Source-URL: https://kdu.ac.lk/facilities-for-students/
+Category: support-services
+---
+KDU states that if students need help during their studies, the university offers a range of support services for problems of an academic or personal nature, and that available services vary depending on the campus. Under student services, KDU lists counselling, where trained counsellors are available for students facing challenges in their studies, relationships or other issues, and students experiencing difficulties adjusting to changes at KDU are encouraged to schedule a consultation. KDU notes that its helpline numbers are available and updated regularly, so students should check the official Facilities for Students page for current details rather than relying on old numbers. KDU also lists careers guidance for students unsure about their field after graduation and final-year students looking for a first job, accommodation information, clubs and societies, transport information, medical facilities where an on-campus medical room can provide first-aid treatment, information and referrals, and libraries and computer labs. Because details can change, students should confirm current arrangements on the official KDU page or through their faculty.

@@ -1,0 +1,6 @@
+Title: Adjustment, homesickness and loneliness
+Publisher: James Cook University (summarised)
+Source-URL: https://www.jcu.edu.au/health-wellbeing-belonging/resources/information-sheets/Information-Sheet-Adjustment-Homesickness-and-Loneliness.pdf
+Category: adjustment-wellbeing
+---
+Moving to a new place requires adjustment, and tertiary education brings new routines and a new environment that can make students feel anxious, lonely, isolated or homesick. Adjustment is a normal process and patterns vary from student to student; it can be harder when a student is also adjusting to a new language or culture. Making connections with other people can reduce loneliness and homesickness and make adjustment easier. Practical ways to connect include attending orientation and information sessions, joining social, sporting or club groups, attending study groups and tutorials, and taking opportunities to interact with other students at university events. Students should learn what support services exist on campus, such as counselling and wellbeing services, mentoring programmes and student support officers, before they urgently need them. Being self-compassionate, allowing sadness at times, setting up a room with familiar things, talking to someone new, and not isolating in a room all help. Other new students often feel the same way, even if they do not show it.
