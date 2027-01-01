@@ -127,7 +127,7 @@ Embedding similarity scores vary by model. After step 9, look at the
 `top_score` column in `evaluation\results.csv`. Answerable queries should
 score above `SIMILARITY_THRESHOLD` in `config.py` (default 0.45) and the
 unanswerable query T13 below `UNCLASSIFIED_SIMILARITY_THRESHOLD` (default
-0.55). If not, adjust those two values in `config.py`, re-run step 9, and
+0.60). If not, adjust those two values in `config.py`, re-run step 9, and
 report the values you actually used.
 
 ### Changing models
@@ -152,7 +152,6 @@ the default because the target laptop has 16 GB RAM and a 4 GB GPU.
 - `evaluation/` — 14 test queries, runner, results (CSV + Markdown)
 - `tests/` — offline unit tests
 - `scripts/` — Ollama check, index build, competency questions
-- `REPORT_OUTLINE.md` — report structure mapped to the brief and E1–E8
 - `AI_DECLARATION.md` — draft AI-assistance declaration to adapt
 
 ## Offline testing note (honesty)
